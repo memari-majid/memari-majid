@@ -6,6 +6,10 @@ My work spans **LLMs and RAG, multi-agent systems, model evaluation, computer vi
 
 [Google Scholar](https://scholar.google.com/citations?user=LQI4T24AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5654-4996) · [LinkedIn](https://www.linkedin.com/in/majid-memari/) · [NVIDIA instructor profile](https://www.nvidia.com/en-eu/training/instructor-directory/bio/?instructorId=003Vv00000J9hZLIAZ)
 
+## Learn Forward Deployed Engineering
+
+My [free, self-paced FDE course](https://www.majidmemari.com/teaching/fde) follows a fictional service desk from the first customer interview to a pilot decision. Work through 12 lessons, build and evaluate a Python prototype, and defend a rollout and handoff plan. The [lab and field workbook](https://github.com/memari-majid/majidmemari/tree/main/docs/fde) are available on GitHub.
+
 ## Selected public projects
 
 | Project | Hands-on work |
