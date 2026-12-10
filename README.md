@@ -6,7 +6,7 @@
 
 I’m an AI scientist and assistant professor of computer science at Utah Valley University. My research spans public records, education, and computer vision.
 
-I love music and snowboarding. You can find me in Park City every weekend.
+I love blues and snowboarding. You can find me in Park City every weekend.
 
 [Research and publications](https://www.majidmemari.com/projects) · [Google Scholar](https://scholar.google.com/citations?user=LQI4T24AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5654-4996) · [LinkedIn](https://www.linkedin.com/in/majid-memari/)
 
