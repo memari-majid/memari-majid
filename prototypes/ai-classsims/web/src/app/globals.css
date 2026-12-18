@@ -1,0 +1,164 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Shared visual identity with majidmemari.com. */
+:root {
+  color-scheme: light;
+  --background: #f7f6f2;
+  --foreground: #243249;
+  --card: #ffffff;
+  --card-foreground: #243249;
+  --popover: #ffffff;
+  --popover-foreground: #243249;
+  --primary: #007f7a;
+  --primary-foreground: #ffffff;
+  --secondary: #e7efed;
+  --secondary-foreground: #182a46;
+  --muted: #efeee9;
+  --muted-foreground: #526174;
+  --accent: #e0f1ed;
+  --accent-foreground: #005f5b;
+  --destructive: #b42335;
+  --border: #d9deda;
+  --input: #d9deda;
+  --ring: #2563eb;
+  --chart-1: #007f7a;
+  --chart-2: #2563eb;
+  --chart-3: #9a681d;
+  --chart-4: #688195;
+  --chart-5: #7865a8;
+  --radius: 0.875rem;
+  --sidebar: #efeee9;
+  --sidebar-foreground: #243249;
+  --sidebar-primary: #007f7a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e0f1ed;
+  --sidebar-accent-foreground: #182a46;
+  --sidebar-border: #d9deda;
+  --sidebar-ring: #2563eb;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #111c2d;
+  --foreground: #e9eef4;
+  --card: #182a46;
+  --card-foreground: #e9eef4;
+  --popover: #182a46;
+  --popover-foreground: #e9eef4;
+  --primary: #62d5c8;
+  --primary-foreground: #111c2d;
+  --secondary: #23354c;
+  --secondary-foreground: #e9eef4;
+  --muted: #23354c;
+  --muted-foreground: #b5c2d3;
+  --accent: #23484c;
+  --accent-foreground: #c3fff1;
+  --destructive: #ff9aa5;
+  --border: #35475c;
+  --input: #35475c;
+  --ring: #8caeff;
+  --chart-1: #62d5c8;
+  --chart-2: #8caeff;
+  --chart-3: #e8bc73;
+  --chart-4: #9dbed7;
+  --chart-5: #baa6ed;
+  --sidebar: #182a46;
+  --sidebar-foreground: #e9eef4;
+  --sidebar-primary: #62d5c8;
+  --sidebar-primary-foreground: #111c2d;
+  --sidebar-accent: #23484c;
+  --sidebar-accent-foreground: #e9eef4;
+  --sidebar-border: #35475c;
+  --sidebar-ring: #8caeff;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* A quiet route back to the complete prototype collection. */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--foreground);
+}
+.portfolio-brand {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  padding: 0.65rem clamp(1rem, 4vw, 2rem);
+  background: var(--card);
+  color: var(--muted-foreground);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.portfolio-brand a {
+  color: var(--primary);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+.portfolio-brand a:hover { text-decoration: underline; }
+.portfolio-brand a:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+  border-radius: 2px;
+}

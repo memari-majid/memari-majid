@@ -1,0 +1,10 @@
+!*.json
+!src/lib/
+!src/lib/**
+node_modules/
+.next/
+.vercel/
+.env*
+*.tsbuildinfo
+src/app/.well-known/workflow/
+.vercel
