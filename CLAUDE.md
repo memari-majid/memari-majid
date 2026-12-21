@@ -12,3 +12,9 @@
 ## Review
 
 Preview `README.md` as GitHub Markdown. Check the banner, attribution and research links, then verify that paper links resolve to the works described. There is no build step.
+
+## Where files go
+
+- Save every file inside this repo. Never write to ~/Desktop, ~/Downloads, ~/Documents outside GitHub, ~/.codex, /tmp or any other location on this Mac. Use a gitignored folder inside the repo for scratch work.
+- Extra git worktrees go in .worktrees/<name> inside the repo, and old snapshots go in .archive/.
+- Large files (rendered video, audio, big PDFs) stay local inside the repo and are gitignored. Everything else is committed and pushed.
